@@ -1,5 +1,5 @@
 [project]
-name = "obsidian-api-mcp-server"
+name = "iflow-mcp_pmmvr-obsidian-api-mcp-server"
 version = "1.0.1"
 description = "MCP server enabling AI agents to perform natural knowledge discovery and analysis across Obsidian vaults"
 readme = "README.md"
